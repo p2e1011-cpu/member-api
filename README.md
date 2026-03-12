@@ -4,7 +4,7 @@ Alert Threshold: 80%
 Email Notification: 설정 완료
 
 스크린샷
-![memberapi1.png](../../Users/%EA%B9%80%EC%9D%B8%EB%AA%A9/Downloads/memberapi1.png)
+![memberapi1](images/memberapi1.png)
 
 LV1 - Actuator Health Check
 Health Endpoint
@@ -17,7 +17,7 @@ http://localhost:8080/actuator/health
 "status": "UP"
 }
 
-![memberapi2.png](../../Users/%EA%B9%80%EC%9D%B8%EB%AA%A9/Downloads/memberapi2.png)
+![memberapi2](images/memberapi2.png)
 
 LV2 - Actuator Info
 Actuator Info Endpoint URL
@@ -30,8 +30,8 @@ http://3.35.166.166:8080/actuator/info
 "team-name": "your-team-name"
 } 
 
-![memberapi3.png](../../Users/%EA%B9%80%EC%9D%B8%EB%AA%A9/Downloads/memberapi3.png)
-![memberapi4.png](../../Users/%EA%B9%80%EC%9D%B8%EB%AA%A9/Downloads/memberapi4.png)
+![memberapi3](images/memberapi3.png)
+![memberapi4](images/memberapi4.png)
 
 Lv3 S3
 Presigned URL
