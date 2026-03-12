@@ -4,7 +4,7 @@ Alert Threshold: 80%
 Email Notification: 설정 완료
 
 스크린샷
-https://cdn.discordapp.com/attachments/1454985457946464316/1480802035619205297/image.png?ex=69b2515d&is=69b0ffdd&hm=a0c2ed05ce04c81eed77a480174d120295f8e5f3c7e743cd7665c9a59e9c562f&
+![memberapi1.png](../../Users/%EA%B9%80%EC%9D%B8%EB%AA%A9/Downloads/memberapi1.png)
 
 LV1 - Actuator Health Check
 Health Endpoint
@@ -17,7 +17,7 @@ http://localhost:8080/actuator/health
 "status": "UP"
 }
 
-https://cdn.discordapp.com/attachments/1454985457946464316/1480813501504159836/image.png?ex=69b25c0a&is=69b10a8a&hm=ab7e1ff13308a2153b5feb43e31ad6735b2b31ed24bc09e66ca3ddc1ed595a4b&
+![memberapi2.png](../../Users/%EA%B9%80%EC%9D%B8%EB%AA%A9/Downloads/memberapi2.png)
 
 LV2 - Actuator Info
 Actuator Info Endpoint URL
@@ -30,9 +30,8 @@ http://3.35.166.166:8080/actuator/info
 "team-name": "your-team-name"
 } 
 
-https://cdn.discordapp.com/attachments/1454985457946464316/1480838458724319252/image.png?ex=69b1ca89&is=69b07909&hm=c6459227da0bb06a5cfc11be40a22b551d14705ce28200445143ee187fe098ae&
-
-https://cdn.discordapp.com/attachments/1454985457946464316/1480839060015677520/image.png?ex=69b1cb18&is=69b07998&hm=8a1ad7d6223d357c6c01104d72b710522e7b16b7819f1f3fd3adf0349824c0b5&
+![memberapi3.png](../../Users/%EA%B9%80%EC%9D%B8%EB%AA%A9/Downloads/memberapi3.png)
+![memberapi4.png](../../Users/%EA%B9%80%EC%9D%B8%EB%AA%A9/Downloads/memberapi4.png)
 
 Lv3 S3
 Presigned URL
